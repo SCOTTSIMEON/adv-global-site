@@ -1,0 +1,309 @@
+{
+  "checked_at": "2026-12-11T13:01:54.410777+00:00",
+  "base_url": "https://scottsimeon.github.io/adv-global-site/",
+  "desktop": {
+    "label": "desktop",
+    "width": 1440,
+    "height": 900,
+    "pages": [
+      {
+        "page": "index.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/index.html",
+        "title": "ADV Global \u2014 Research, AI capability, and digital execution",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html#main",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-index.png"
+      },
+      {
+        "page": "about.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/about.html",
+        "title": "About \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/about.html#main",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-about.png"
+      },
+      {
+        "page": "services.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/services.html",
+        "title": "Services \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html#main",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-services.png"
+      },
+      {
+        "page": "technology.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/technology.html",
+        "title": "Technology \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html#main"
+        ],
+        "screenshot": "evidence\\live\\desktop-technology.png"
+      },
+      {
+        "page": "opportunities.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+        "title": "Opportunities \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html#main",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-opportunities.png"
+      },
+      {
+        "page": "contact.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/contact.html",
+        "title": "Contact \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html#main",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-contact.png"
+      },
+      {
+        "page": "404.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/404.html",
+        "title": "Page not found \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/404.html#main",
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\desktop-404.png"
+      }
+    ]
+  },
+  "mobile": {
+    "label": "mobile",
+    "width": 390,
+    "height": 844,
+    "pages": [
+      {
+        "page": "index.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/index.html",
+        "title": "ADV Global \u2014 Research, AI capability, and digital execution",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html#main",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-index.png"
+      },
+      {
+        "page": "about.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/about.html",
+        "title": "About \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/about.html#main",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-about.png"
+      },
+      {
+        "page": "services.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/services.html",
+        "title": "Services \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html#main",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-services.png"
+      },
+      {
+        "page": "technology.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/technology.html",
+        "title": "Technology \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html#main"
+        ],
+        "screenshot": "evidence\\live\\mobile-technology.png"
+      },
+      {
+        "page": "opportunities.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+        "title": "Opportunities \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html#main",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-opportunities.png"
+      },
+      {
+        "page": "contact.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/contact.html",
+        "title": "Contact \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html#main",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-contact.png"
+      },
+      {
+        "page": "404.html",
+        "url": "https://scottsimeon.github.io/adv-global-site/404.html",
+        "title": "Page not found \u2014 ADV Global",
+        "body_visible": true,
+        "horizontal_overflow": false,
+        "broken_images": [],
+        "console_severe": [],
+        "internal_links": [
+          "https://scottsimeon.github.io/adv-global-site/404.html#main",
+          "https://scottsimeon.github.io/adv-global-site/about.html",
+          "https://scottsimeon.github.io/adv-global-site/contact.html",
+          "https://scottsimeon.github.io/adv-global-site/index.html",
+          "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+          "https://scottsimeon.github.io/adv-global-site/services.html",
+          "https://scottsimeon.github.io/adv-global-site/technology.html"
+        ],
+        "screenshot": "evidence\\live\\mobile-404.png"
+      }
+    ]
+  },
+  "mobile_menu": {
+    "toggle_found": true,
+    "opens": true,
+    "closes": true,
+    "links": [
+      "https://scottsimeon.github.io/adv-global-site/index.html",
+      "https://scottsimeon.github.io/adv-global-site/about.html",
+      "https://scottsimeon.github.io/adv-global-site/services.html",
+      "https://scottsimeon.github.io/adv-global-site/technology.html",
+      "https://scottsimeon.github.io/adv-global-site/opportunities.html",
+      "https://scottsimeon.github.io/adv-global-site/contact.html"
+    ]
+  },
+  "link_status": {
+    "https://scottsimeon.github.io/adv-global-site/404.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/about.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/contact.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/index.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/opportunities.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/services.html": 200,
+    "https://scottsimeon.github.io/adv-global-site/technology.html": 200
+  },
+  "console_errors": 0,
+  "failures": [],
+  "ok": true
+}

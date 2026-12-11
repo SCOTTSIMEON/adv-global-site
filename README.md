@@ -4,10 +4,10 @@ Static, dependency-free website for **ADV Global — Autonomous Digital Ventures
 
 ## Status
 
-- Built and tested locally.
-- **Not deployed.** GitHub CLI is installed on this machine, but no GitHub account is
-  authenticated. No repository, workflow run, or public URL has been created.
-- Intended host: free GitHub Pages. No domain has been purchased and no paid hosting is used.
+- **Live at <https://scottsimeon.github.io/adv-global-site/>** on free GitHub Pages.
+- Deployed by `.github/workflows/pages.yml` on every push to `main`; GitHub Pages
+  build type is `workflow`.
+- No domain has been purchased and no paid hosting is used.
 - No analytics, cookies, external fonts, or third-party scripts.
 
 ## Pages
@@ -35,38 +35,43 @@ Open <http://localhost:8000>.
 
 ```bash
 python tools/check_site.py
+python tools/browser_check.py
+python tools/live_check.py
 ```
 
-This verifies that required pages and assets exist, every page has a title, and every local
-link resolves. It does not replace a visual check in a browser.
+`check_site.py` verifies that required pages and assets exist, every page has a title,
+and every local link resolves. `browser_check.py` exercises the local copy in a real
+headless browser. `live_check.py` repeats the browser, navigation, asset, and console
+checks against the deployed public URL and writes `evidence/live/`.
 
-## Publish to free GitHub Pages
+## Publishing
 
 These commands require your own GitHub authentication. They do not need a paid plan or a
 custom domain.
 
 ```bash
 cd ADV_WEBSITE
-
 git init -b main
 git add .
 git commit -m "Build ADV Global public website"
 
 gh auth login
-gh repo create <your-github-username>/adv-global-website --public --source . --remote origin --push
+gh repo create SCOTTSIMEON/adv-global-site --public --source . --remote origin --push
 ```
 
-Then enable GitHub Pages with the GitHub Actions build type:
+The repository for this deployment is <https://github.com/SCOTTSIMEON/adv-global-site>.
+`main` is the deployment branch, and the site is published with the GitHub Actions
+build type:
 
 ```bash
 gh api --method POST \
-  /repos/<your-github-username>/adv-global-website/pages \
+  /repos/SCOTTSIMEON/adv-global-site/pages \
   -f build_type=workflow
 ```
 
 If Pages is already enabled and the call says it exists, open:
 
-`https://github.com/<your-github-username>/adv-global-website/settings/pages`
+`https://github.com/SCOTTSIMEON/adv-global-site/settings/pages`
 
 and set **Source** to **GitHub Actions**.
 
@@ -80,11 +85,12 @@ gh run watch
 Public URL (project site):
 
 ```text
-https://<your-github-username>.github.io/adv-global-website/
+https://scottsimeon.github.io/adv-global-site/
 ```
 
-If the repository is named `<your-github-username>.github.io`, the URL is
-`https://<your-github-username>.github.io/`.
+A project site is served under the repository subpath, so every internal link and
+asset reference is relative. Do not change them to root-absolute (`/assets/...`) paths;
+that would break under this subdirectory.
 
 ## What is intentionally not claimed
 
