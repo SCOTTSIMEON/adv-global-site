@@ -1,0 +1,186 @@
+{
+  "desktop": [
+    {
+      "clientWidth": 1424,
+      "h1": "Careful research. Applied AI. Work that can be checked.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "ADV Global \u2014 Research, AI capability, and digital execution",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "index.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "A company built to earn trust before it asks for it.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "About \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "about.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "Defined digital work, scoped before it starts.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "Services \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "services.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "Technology should make the work more checkable, not less.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "Technology \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "technology.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "Bring a real task, not a vague invitation.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "Opportunities \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "opportunities.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "Start with a clear question.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "Contact \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "contact.html"
+    },
+    {
+      "clientWidth": 1424,
+      "h1": "That page does not exist.",
+      "navDisplay": "flex",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 1424,
+      "title": "Page not found \u2014 ADV Global",
+      "toggleDisplay": "none",
+      "visibleNavLinks": 6,
+      "page": "404.html"
+    }
+  ],
+  "mobile": [
+    {
+      "clientWidth": 500,
+      "h1": "Careful research. Applied AI. Work that can be checked.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "ADV Global \u2014 Research, AI capability, and digital execution",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "index.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "A company built to earn trust before it asks for it.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "About \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "about.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "Defined digital work, scoped before it starts.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "Services \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "services.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "Technology should make the work more checkable, not less.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "Technology \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "technology.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "Bring a real task, not a vague invitation.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "Opportunities \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "opportunities.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "Start with a clear question.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "Contact \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "contact.html"
+    },
+    {
+      "clientWidth": 500,
+      "h1": "That page does not exist.",
+      "navDisplay": "none",
+      "navLinks": 6,
+      "overflow": false,
+      "scrollWidth": 500,
+      "title": "Page not found \u2014 ADV Global",
+      "toggleDisplay": "flex",
+      "visibleNavLinks": 0,
+      "page": "404.html"
+    }
+  ],
+  "console_errors": [],
+  "mobile_menu_open": {
+    "clientWidth": 500,
+    "h1": "Careful research. Applied AI. Work that can be checked.",
+    "navDisplay": "flex",
+    "navLinks": 6,
+    "overflow": false,
+    "scrollWidth": 500,
+    "title": "ADV Global \u2014 Research, AI capability, and digital execution",
+    "toggleDisplay": "flex",
+    "visibleNavLinks": 6
+  }
+}
